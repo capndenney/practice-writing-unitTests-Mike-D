@@ -1,4 +1,4 @@
-Class Product {
+class Product {
     constructor (itemName, quantity = 1) {
         this.itemName = itemName;
         this.quantity = quantity;
