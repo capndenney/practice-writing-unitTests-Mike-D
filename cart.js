@@ -1,6 +1,6 @@
 class Product {
-    constructor (itemName, quantity = 1) {
-        this.itemName = itemName;
+    constructor (item, quantity = 1) {
+        this.item = item;
         this.quantity = quantity;
     }
 }
@@ -11,11 +11,11 @@ function addItem (cart, item, quantity) {
         quantity
     )
     cart.push(newItem);
-    console.log(`Added ${newItem.quantity} ${newItem.item}(s) to the cart.`)
+    return `Added ${newItem.quantity} ${newItem.item}(s) to the cart.`
 }
 
 function removeItem (cart, item) {
-    const cutItem = cart.findIndex(cart => cart.itemName === item);
+    const cutItem = cart.findIndex(cart => cart.item === item);
     cart.splice(cutItem,1);
     return cart;
 }
