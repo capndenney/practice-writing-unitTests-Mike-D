@@ -1,0 +1,23 @@
+{
+  "name": "practice-writing-unittests-mike-d",
+  "version": "1.0.0",
+  "description": "",
+  "main": "cart.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/capndenney/practice-writing-unitTests-Mike-D.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/capndenney/practice-writing-unitTests-Mike-D/issues"
+  },
+  "homepage": "https://github.com/capndenney/practice-writing-unitTests-Mike-D#readme",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
