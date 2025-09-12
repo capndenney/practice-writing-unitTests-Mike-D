@@ -28,7 +28,8 @@ function removeItem (cart, item) {
             return cart; }
 }
 
-function getTotalItems(cart) {
+function getTotalItems(cart) { 
+    if(typeof(cart))
     return cart.reduce((acc, cur) => acc + cur.quantity, 0);
 }
 
